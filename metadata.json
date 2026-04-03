@@ -1,0 +1,9 @@
+{
+  "name": "Remix: BlockTicket Verify",
+  "description": "Blockchain-based event ticket authenticity verification system using QR codes and NFTs.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
